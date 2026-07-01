@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report without a GitHub account
+    url: https://forms.gle/xZhiMFca5T2epfAo6
+    about: Patients and families welcome — use our feedback form, no account needed.
+  - name: Editorial standards & how we verify
+    url: https://whatislca.com/en/editorial-standards
+    about: How we source, review, and keep content current.
+  - name: WhatIsLCA website
+    url: https://whatislca.com
+    about: The main site.

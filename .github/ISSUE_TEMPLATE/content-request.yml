@@ -1,0 +1,32 @@
+name: 💡 Suggest new or expanded content
+description: A gene, LCA type, researcher, organization, treatment, or timeline event to add or expand.
+title: "Content: "
+labels: ["content"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - LCA type / gene
+        - Researcher
+        - Organization
+        - Treatment / therapy
+        - Timeline event
+        - Living with LCA / support
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What should we add or expand?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Supporting source (optional)
+      placeholder: https://pubmed.ncbi.nlm.nih.gov/...
+    validations:
+      required: false

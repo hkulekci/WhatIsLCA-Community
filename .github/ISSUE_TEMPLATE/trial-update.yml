@@ -1,0 +1,46 @@
+name: 🧪 Clinical trial update
+description: A trial's status, phase, sponsor, or results changed.
+title: "Trial update: "
+labels: ["trial-update"]
+body:
+  - type: input
+    id: gene
+    attributes:
+      label: Gene / LCA type
+      placeholder: e.g. RPE65 / LCA2
+    validations:
+      required: false
+  - type: input
+    id: nct
+    attributes:
+      label: Trial ID (NCT)
+      placeholder: NCT00999609
+    validations:
+      required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: What changed?
+      options:
+        - Recruitment status
+        - Phase
+        - Sponsor
+        - Results / readout
+        - Completed / terminated
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: ClinicalTrials.gov link or official announcement.
+      placeholder: https://clinicaltrials.gov/study/NCT...
+    validations:
+      required: true

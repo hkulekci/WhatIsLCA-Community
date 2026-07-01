@@ -1,0 +1,43 @@
+name: 🩺 Clinician / researcher review
+description: Offer to review a page in your area of expertise (you receive a public "Medically reviewed by" byline).
+title: "Review: "
+labels: ["medical-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping validate LCA information. In return for a review we display a public **"Medically reviewed by [your name, credentials]"** byline with a link to your profile or lab. Please only review within your area of competence.
+  - type: input
+    id: page
+    attributes:
+      label: Page / area you can review
+      placeholder: https://whatislca.com/en/types/lca2-rpe65
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name & credentials
+      placeholder: e.g. Jane Doe, MD, PhD
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+    validations:
+      required: false
+  - type: input
+    id: profile
+    attributes:
+      label: Profile / ORCID / lab link
+      description: For the public byline credit.
+    validations:
+      required: false
+  - type: textarea
+    id: coi
+    attributes:
+      label: Conflicts of interest
+      description: Any relevant financial or professional interests to disclose.
+    validations:
+      required: false

@@ -1,0 +1,59 @@
+name: 🔧 Report an error / correction
+description: A fact, date, gene, trial, or citation looks wrong or out of date.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep WhatIsLCA accurate. Medical accuracy is our top priority — corrections should point to a reliable **primary** source (PubMed, OMIM, NEJM, The Lancet, Nature, FDA, ClinicalTrials.gov).
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Where you found the issue (auto-filled if you used the "Report" button on the site).
+      placeholder: https://whatislca.com/en/types/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of error?
+      options:
+        - Wrong or outdated fact
+        - Wrong date
+        - Gene / protein name
+        - Clinical trial (NCT, phase, status)
+        - Citation / source
+        - Typo / wording
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Quote or describe the specific statement that looks incorrect.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it say?
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Supporting source
+      description: A link to a reliable primary source (strongly preferred).
+      placeholder: https://pubmed.ncbi.nlm.nih.gov/...
+    validations:
+      required: false
+  - type: input
+    id: role
+    attributes:
+      label: Your role (optional)
+      description: e.g. patient, family member, clinician, researcher — helps us prioritise.
+    validations:
+      required: false

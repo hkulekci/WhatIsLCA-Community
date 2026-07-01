@@ -1,0 +1,39 @@
+name: 📄 Suggest a source / new study
+description: Point us to a new paper, result, or authoritative source to add or cite.
+title: "Source: "
+labels: ["new-evidence"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Related page (optional)
+      placeholder: https://whatislca.com/en/...
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      placeholder: https://pubmed.ncbi.nlm.nih.gov/...
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Source type
+      options:
+        - Peer-reviewed journal article
+        - Preprint
+        - Conference abstract (e.g. ARVO)
+        - Regulatory (FDA / EMA)
+        - Clinical trial registry (ClinicalTrials.gov)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: adds
+    attributes:
+      label: What does it add or change?
+      description: Which fact does this source support, update, or correct?
+    validations:
+      required: true
